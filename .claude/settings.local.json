@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun add:*)",
+      "Bash(bun run:*)",
+      "Bash(bun pm:*)",
+      "Bash(findstr:*)",
+      "Bash(bun install:*)",
+      "Bash(timeout /t 5 /nobreak)",
+      "Bash(curl:*)",
+      "Bash(bash:*)",
+      "Bash(dir:*)",
+      "Bash(bunx drizzle-kit generate:*)",
+      "Bash(bunx drizzle-kit migrate:*)",
+      "Bash(bun build:*)",
+      "Bash(pkill:*)",
+      "Bash(bun -e:*)",
+      "Bash(tasklist:*)",
+      "Bash(taskkill:*)",
+      "Bash(npx drizzle-kit generate:*)",
+      "Bash(npx drizzle-kit push:*)",
+      "Bash(ALICE_TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0NjIzNTkxMjcyNzQ3MDA4IiwiZXhwIjoxNzcwOTkzOTE4LCJpYXQiOjE3NzA5OTMwMTh9.SaR6iPzAmW-t5mW039TV0gEQCO3ubFv09JlnK2M6Ltw\")",
+      "Bash(DAVE_TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0NjI3NDM5MTQ1NzE3NzYwIiwiZXhwIjoxNzcwOTk1MDU4LCJpYXQiOjE3NzA5OTQxNTh9.E1p8UgY0gEWXWFd1EJXiK6gUjiQrd6bYSb7-Hl7lQt4\")"
+    ]
+  }
+}
